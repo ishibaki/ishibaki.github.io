@@ -19,6 +19,7 @@ I am interested in Development.
 - [Statistical Validation Verifies That Enantiomorphic States of Chiral Cells Are Determinant Dictating the Left- or Right-Handed Direction of the Hindgut Rotation in *Drosophila*](https://www.mdpi.com/2073-8994/12/12/1991/htm)
 - [Epithelial cell chirality emerges through the dynamic concentric pattern of actomyosin](https://doi.org/10.7554/eLife.102296)
 - [*extra macrochaetae*, encoding *Drosophila* Id, controls apical cell shape in the hindgut epithelium](https://doi.org/10.17912/micropub.biology.000526)
+- [Cell-cell friction organizes single-cell chiral activity into multicellular chirality](https://arxiv.org/abs/2612.16130)
 - [Chiral cell sliding drives left-right asymmetric organ twisting](https://elifesciences.org/articles/32506)
 - [Cells with Broken Left–Right Symmetry: Roles of Intrinsic Cell Chirality in Left–Right Asymmetric Epithelial Morphogenesis](https://www.mdpi.com/2073-8994/11/4/505)
 - [The *Drosophila* AWP1 ortholog Doctor No regulates JAK/STAT signaling for left-right asymmetry in the gut by promoting receptor endocytosis](https://doi.org/10.1242/dev.201224)
